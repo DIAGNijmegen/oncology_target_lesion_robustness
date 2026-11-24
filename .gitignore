@@ -1,0 +1,4 @@
+slurm_commands/
+old/
+__pycache__/
+*.csv
