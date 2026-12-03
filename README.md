@@ -122,4 +122,4 @@ docker run --rm -it -p 8888:8888 -v "$(pwd)":/app -w /app lesion-robustness jupy
 
 ## Attribution and contact
 
-This research is part of the Oncology Research Group at the Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center ([visit our group page](https://diagnijmegen.nl/research/oncology "https://diagnijmegen.nl/research/oncology")). For questions, please send an email to rianne.weber@radboudumc.nl and alesas.hering@radboudumcl.nl.
+This research is part of the Oncology Research Group at the Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center ([visit our group page](https://diagnijmegen.nl/research/oncology "https://diagnijmegen.nl/research/oncology")). For questions, please send an email to rianne.weber@radboudumc.nl and alessa.hering@radboudumcl.nl.
