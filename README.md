@@ -7,15 +7,15 @@ To be able to run the code, the added dockerfile can be used. More information o
 
 ## Utils
 
-**utils/preprocessing/eligibility.py**: Loads per-patient CSV files and builds `eligibility_df`. Computes lesion-level eligibility flags (RECIST diameter thresholds), tumor burden, growth metrics, and mixed response categories.
+**utils/eligibility.py**: Loads per-patient CSV files and builds `eligibility_df`. Computes lesion-level eligibility flags (RECIST diameter thresholds), tumor burden, growth metrics, and mixed response categories.
 
-**utils/preprocessing/lesion_measurements.py**: Image-level computations. Reads segmentation files, measures in-plane long and short axis diameters, and parses voxel spacing.
+**utils/lesion_measurements.py**: Image-level computations. Reads segmentation files, measures in-plane long and short axis diameters, and parses voxel spacing.
 
-**utils/preprocessing/recist_calculation.py**: Generates all valid target lesion combinations per patient and computes RECIST outcomes (diametric and volumetric) for each combination, producing `recist_results_df`.
+**utils/recist_calculation.py**: Generates all valid target lesion combinations per patient and computes RECIST outcomes (diametric and volumetric) for each combination, producing `recist_results_df`.
 
-**utils/postprocessing/statistics.py**: Computes patient-level statistics from `recist_results_df`: modal predictions, modal accuracy, within-patient agreement probabilities, and percentage metrics, producing `agreement_df`.
+**utils/statistics.py**: Computes patient-level statistics from `recist_results_df`: modal predictions, modal accuracy, within-patient agreement probabilities, and percentage metrics, producing `agreement_df`.
 
-**utils/postprocessing/plotting.py**: Plots confusion matrices, combination histograms, and prints accuracy and agreement summaries.
+**utils/plotting.py**: Plots confusion matrices, combination histograms, and prints accuracy and agreement summaries.
 
 ## Dataframes
 
@@ -122,4 +122,8 @@ docker run --rm -it -p 8888:8888 -v "$(pwd)":/app -w /app lesion-robustness jupy
 
 ## Attribution and contact
 
-This research is part of the Oncology Research Group at the Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center ([visit our group page](https://diagnijmegen.nl/research/oncology "https://diagnijmegen.nl/research/oncology")). For questions, please send an email to rianne.weber@radboudumc.nl and alessa.hering@radboudumcl.nl.
+This research is part of the Oncology Research Group at the Diagnostic Image Analysis Group (DIAG), Radboud University Medical Center ([visit our group page](https://diagnijmegen.nl/research/oncology "https://diagnijmegen.nl/research/oncology")). For questions, please send an email to rianne.weber@radboudumc.nl and alessa.hering@radboudumc.nl.
+
+## License
+
+Copyright 2026 Radboud University Medical Center, Nijmegen, The Netherlands. Licensed under the Apache License 2.0; see [LICENSE](LICENSE).
